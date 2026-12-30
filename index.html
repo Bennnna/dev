@@ -30,6 +30,7 @@
         /*===== RESEARCH CARDS =====*/
         .work__container {
             align-items: start;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
         }
 
         .work__card {
@@ -51,30 +52,6 @@
             width: 100%;
             height: auto;
             object-fit: contain;
-        }
-
-        /*===== PHYSMARGIN THUMBNAIL =====*/
-        #work-physmargin .physmargin-thumbnail {
-            width: 100%;
-            height: 260px !important;
-            min-height: 260px !important;
-            padding: 16px;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            background-color: #fff;
-            box-sizing: border-box;
-        }
-
-        #work-physmargin .physmargin-thumbnail img {
-            display: block !important;
-            width: 100% !important;
-            height: 100% !important;
-            max-width: 100%;
-            max-height: 100%;
-            object-fit: contain !important;
-            border-radius: 0;
         }
 
         /*===== MODAL =====*/
@@ -228,12 +205,6 @@
         }
 
         @media screen and (max-width: 576px) {
-            #work-physmargin .physmargin-thumbnail {
-                height: 220px !important;
-                min-height: 220px !important;
-                padding: 12px;
-            }
-
             #work-modal {
                 padding: 0.5rem;
             }
@@ -461,30 +432,6 @@
                     </div>
                 </a>
 
-                <!--===== PHYSMARGIN-COC =====-->
-                <a href="#"
-                    class="work__card"
-                    id="work-physmargin"
-                    aria-label="Open PhysMargin-CoC details">
-
-                    <div class="work__thumbnail physmargin-thumbnail">
-                        <img src="assets/img/coc.png"
-                            alt="PhysMargin-CoC framework architecture">
-                    </div>
-
-                    <div class="work__info">
-                        <span class="work__venue work__venue--journal">
-                            LMM Lab · Research tool
-                        </span>
-
-                        <h3 class="work__title">
-                            PhysMargin-CoC
-                        </h3>
-
-                        <p class="work__desc">I traced driving claims to time to collision, headway and braking margins to flag contradictions in model explanations.</p>
-                    </div>
-                </a>
-
                 <!--===== BATTERY SOH =====-->
                 <a href="#"
                     class="work__card"
@@ -709,23 +656,6 @@
                     <p>Yipene Cedric Francois Bassole, Sungwoo Kim, Jiwoo Jung, Yunsick Sung. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026.</p>
                     <p>I designed and implemented a VLA pipeline combining visual chain-of-thought reasoning with tree-of-thought evaluation of candidate trajectories. In the published ST-P3 evaluation, adding visual reasoning reduced the mean collision rate from 0.23% to 0.17%.</p>
                     <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
-                `
-            },
-
-            "work-physmargin": {
-                venue: "LMM Lab · Research tool",
-
-                title: "PhysMargin-CoC",
-
-                images: [
-                    {
-                        src: "assets/img/coc.png",
-                        alt: "PhysMargin-CoC framework architecture"
-                    }
-                ],
-
-                description: `
-                    <p>Developed a post-hoc evaluation tool to flag contradictions between driving explanations and physical evidence using signed margins and applicability masks. I traced individual claims to evidence such as time to collision, headway and braking margins.</p>
                 `
             },
 
