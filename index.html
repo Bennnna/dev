@@ -8,7 +8,7 @@
         content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="Jiwoo Jung - AI Researcher & Engineer in computer vision, vision-based reasoning, physics-informed modeling, and quantitative algorithm evaluation.">
+        content="Jiwoo Jung - AI Researcher &amp; Engineer at Dongguk University working on autonomous driving, multimodal reasoning and battery health estimation.">
 
     <meta name="keywords"
         content="AI Researcher, Computer Vision, Vision-Based Reasoning, Algorithm Evaluation, Physics-Informed Machine Learning, PyTorch, Autonomous Driving, Jiwoo Jung">
@@ -266,6 +266,19 @@
                 font-size: 0.95rem;
             }
         }
+        .l-main { overflow-x: clip; }
+        @media (min-width: 768px) and (max-width: 940px) {
+            .nav__item { margin-left: 1.2rem; }
+        }
+        .profile { line-height: 1.65; overflow-wrap: anywhere; }
+        .profile h3 { margin: 1.6rem 0 .4rem; color: var(--first-color); }
+        .profile article { padding: 1rem 0; border-bottom: 1px solid #dce3ef; }
+        .profile time { display: block; font-size: .88rem; color: #526584; }
+        .profile ul { list-style: disc; padding-left: 1.2rem; margin-top: .6rem; }
+        .profile a, .modal__description a { color: #2453bf; text-decoration: underline; }
+        .profile p + p { margin-top: .7rem; }
+        #contact .profile { text-align: center; }
+        .home__title { font-size: clamp(1.9rem, 5vw, 3.65rem); }
     </style>
 </head>
 
@@ -300,10 +313,13 @@
 
                     <li class="nav__item">
                         <a href="#work" class="nav__link">
-                            Research & Publications
+                            Research
                         </a>
                     </li>
 
+                    <li class="nav__item">
+                        <a href="#experience" class="nav__link">Experience</a>
+                    </li>
                     <li class="nav__item">
                         <a href="#contact" class="nav__link">
                             Contact
@@ -332,7 +348,7 @@
                     I'm
                     <span class="home__title-color">Jiwoo</span>
                     <br>
-                    AI Researcher
+                    AI Researcher<br> &amp; Engineer
                 </h1>
 
                 <a href="#contact" class="button">
@@ -385,197 +401,33 @@
                     </h2>
 
                     <p class="about__text">
-                        <strong>
-                            M.S., Department of Computer Science and Artificial
-                            Intelligence, Dongguk University, Seoul.
-                        </strong>
-                        <br><br>
-
-                        My research focuses on autonomous-driving
-                        Vision-Language-Action (VLA) models, visual reasoning,
-                        and driving-capability evaluation. My work spans
-                        research published at <em>CVPR 2026</em> and national
-                        R&amp;D projects supported by IITP/MSIT and
-                        KIPoT/경찰청, connecting model development with
-                        structured evaluation.
-                        <br><br>
-
-                        <strong>
-                            CVPR 2026 · HybridDriveVLA
-                        </strong>
-                        — Designed and evaluated an autonomous-driving VLA
-                        pipeline combining Visual Chain-of-Thought reasoning
-                        with Tree-of-Thought evaluation. The research
-                        analyzes driving scenes and compares candidate
-                        decisions through structured visual reasoning.
-                        This work was conducted through
-                        인공지능융합혁신인재양성(IITP/MSIT).
-                        <br><br>
-
-                        <strong>
-                            AI 운전능력평가 표준화사업(KIPoT/경찰청)
-                        </strong>
-                        — Designed AI-based evaluation metrics and benchmark
-                        scenarios for autonomous-driving capability assessment.
-                        Developed a standardized testing pipeline integrating
-                        vision-language models for driving-behavior analysis.
-                        <br><br>
-
-                        <strong>
-                            ICAN AI+X Project (IITP/MSIT)
-                        </strong>
-                        — Developed a Physics-Informed Neural Network
-                        integrating momentum contrastive learning for battery
-                        state-of-health estimation. The research examined
-                        robustness across battery operating conditions and
-                        was published in <em>Complex &amp; Intelligent
-                        Systems</em>. Filed a related patent application.
-                        <br><br>
-
-                        Additional work includes PhysMargin-CoC, a framework
-                        for auditing consistency between VLA reasoning and
-                        physical, comfort, and behavioral evidence.
+                        I’m an M.Eng. candidate in artificial intelligence at Dongguk University in Seoul.
+                        I study how visual reasoning changes driving decisions and whether a model’s explanations agree with vehicle dynamics.
+                        I also develop physics-informed models for estimating battery health from time-series data.
                     </p>
                 </div>
             </div>
+            <div class="profile bd-grid">
+                <h3>Research interests</h3>
+                <p>Multimodal reasoning, autonomous driving, physical AI, model evaluation, time-series modeling</p>
+                <h3>Education</h3>
+                <article><time>Mar 2024 – Feb 2027</time><strong>Dongguk University, Seoul, South Korea</strong><p>Master of Engineering in Artificial Intelligence (expected February 2027)</p></article>
+                <article><time>Mar 2020 – Feb 2024</time><strong>Sunmoon University, Asan, South Korea</strong><p>Bachelor of Engineering in Autonomous Electric Vehicle Engineering</p></article>
+            </div>
         </section>
 
-        <!--===== SKILLS =====-->
         <section class="skills section" id="skills">
             <h2 class="section-title">Skills</h2>
-
-            <div class="skills__container bd-grid">
-                <div>
-                    <h2 class="skills__subtitle">
-                        Professional Skills
-                    </h2>
-
-                    <p class="skills__text">
-                        Research-backed experience in Python and deep learning,
-                        vision-based reasoning, physics-informed modeling,
-                        and quantitative algorithm evaluation.
-                    </p>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bxs-brain skills__icon"></i>
-
-                            <span class="skills__name">
-                                MULTIMODAL AI
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__multimodal"></div>
-
-                        <div>
-                            <span class="skills__percentage">95%</span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bx-check-shield skills__icon"></i>
-
-                            <span class="skills__name">
-                                AI AUDITING
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__agents"></div>
-
-                        <div>
-                            <span class="skills__percentage">90%</span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bxs-car skills__icon"></i>
-
-                            <span class="skills__name">
-                                AUTONOMOUS SYSTEMS
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__autonomous"></div>
-
-                        <div>
-                            <span class="skills__percentage">85%</span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bx-target-lock skills__icon"></i>
-
-                            <span class="skills__name">
-                                VLA MODELS
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__vla"></div>
-
-                        <div>
-                            <span class="skills__percentage">90%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skills__container bd-grid skills__container--second">
-                <div>
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bxl-python skills__icon"></i>
-
-                            <span class="skills__name">
-                                PYTHON
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__python"></div>
-
-                        <div>
-                            <span class="skills__percentage">95%</span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bx-code-alt skills__icon"></i>
-
-                            <span class="skills__name">
-                                PYTORCH / TENSORFLOW
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__pytorch"></div>
-
-                        <div>
-                            <span class="skills__percentage">90%</span>
-                        </div>
-                    </div>
-
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class="bx bxs-server skills__icon"></i>
-
-                            <span class="skills__name">
-                                FASTAPI / DOCKER
-                            </span>
-                        </div>
-
-                        <div class="skills__bar skills__infra"></div>
-
-                        <div>
-                            <span class="skills__percentage">80%</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="profile bd-grid">
+                <p><strong>Programming &amp; Vision</strong><br>Python, NumPy, OpenCV</p>
+                <p><strong>AI Frameworks</strong><br>PyTorch, TensorFlow, Hugging Face Transformers</p>
+                <p><strong>Research Methods</strong><br>VLA evaluation, physics-informed learning, contrastive learning</p>
+                <p><strong>Model Adaptation</strong><br>Fine-tuning, DoRA evaluation, prompt engineering, quantization</p>
+                <p><strong>Backend &amp; Infra</strong><br>FastAPI, Docker, Git, Linux</p>
+                <p><strong>Languages</strong><br>Korean and English</p>
             </div>
         </section>
 
-        <!--===== RESEARCH & PUBLICATIONS =====-->
         <section class="work section" id="work">
             <h2 class="section-title">
                 Research & Publications
@@ -605,11 +457,7 @@
                             HybridDriveVLA
                         </h3>
 
-                        <p class="work__desc">
-                            Vision-based reasoning pipeline with structured
-                            decision evaluation and model-behavior analysis
-                            for autonomous driving.
-                        </p>
+                        <p class="work__desc">In the published ST-P3 evaluation, adding visual reasoning reduced the mean collision rate from 0.23% to 0.17%.</p>
                     </div>
                 </a>
 
@@ -626,19 +474,14 @@
 
                     <div class="work__info">
                         <span class="work__venue work__venue--journal">
-                            Physical-Margin Auditing
+                            LMM Lab · Research tool
                         </span>
 
                         <h3 class="work__title">
                             PhysMargin-CoC
                         </h3>
 
-                        <p class="work__desc">
-                            Physical-Margin Chain-of-Contradiction auditing
-                            for detecting and attributing reasoning–physics
-                            inconsistencies in autonomous-driving
-                            Vision-Language-Action models.
-                        </p>
+                        <p class="work__desc">I traced driving claims to time to collision, headway and braking margins to flag contradictions in model explanations.</p>
                     </div>
                 </a>
 
@@ -659,58 +502,45 @@
                         </span>
 
                         <h3 class="work__title">
-                            Physics-Informed Neural Network
+                            Battery State of Health Estimation
                         </h3>
 
-                        <p class="work__desc">
-                            Physics-guided estimation and contrastive feature
-                            learning, with an emphasis on robustness across
-                            battery operating conditions.
-                        </p>
+                        <p class="work__desc">I led the methodology for this first-author study. The model achieved 0.0952% mean absolute error across four NASA batteries.</p>
                     </div>
                 </a>
             </div>
         </section>
 
-        <!--===== CONTACT =====-->
+        <!--===== EXPERIENCE =====-->
+        <section class="section" id="experience">
+            <h2 class="section-title">Experience</h2>
+            <div class="profile bd-grid">
+                <h3>Research experience</h3>
+                <article><time>Mar 2024 – Feb 2026</time><strong>LMM Lab · Graduate Research Student</strong><p>Dongguk University, Seoul, South Korea</p><ul><li>Developed a post-hoc evaluation tool to flag contradictions between driving explanations and physical evidence using signed margins and applicability masks</li><li>Traced individual claims to evidence such as time to collision, headway and braking margins</li></ul></article>
+                <article><time>Jan 2022 – Feb 2023</time><strong>ASLab Undergraduate Research Intern</strong><p>Sunmoon University</p><ul><li>Investigated data-driven methods for battery state estimation</li></ul></article>
+                <h3>Research projects</h3>
+                <article><time>Mar 2024 – Feb 2026</time><strong>AI Convergence Innovation Human Resources Development</strong><p>Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP), funded by MSIT</p><ul><li>Designed and implemented a VLA pipeline combining visual chain-of-thought reasoning with tree-of-thought evaluation of candidate trajectories</li><li>Compared driving decisions with and without visual reasoning. In the published ST-P3 evaluation, adding visual reasoning reduced the mean collision rate from 0.23% to 0.17%</li><li>Built a Waymo Open Motion Dataset pipeline for ego-centric bird’s-eye views, multimodal inference and paired evaluation of base and DoRA-adapted models</li></ul></article>
+                <article><time>Mar 2024 – Feb 2026</time><strong>ICAN (ICT Challenge and Advanced Network of HRD) AI+X Project</strong><p>Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP), funded by MSIT</p><ul><li>Designed a shared encoder for a physics-informed neural network and momentum contrastive learning to estimate lithium-ion battery state of health (SoH)</li><li>Developed preprocessing and training pipelines with physics-guided augmentation. The model achieved a mean absolute error of 0.0952% across four NASA batteries</li><li>Filed a patent application related to AI-based battery health monitoring</li></ul></article>
+                <article><time>Mar 2024 – Dec 2024</time><strong>AI Driving Capability Evaluation Standardization</strong><p>Korea Institute of Police Technology (KIPoT), funded by Korea Government (KNPA)</p><ul><li>Designed evaluation metrics and benchmark scenarios for autonomous driving systems</li><li>Integrated vision-language models into a standardized pipeline for evaluating driving behavior</li><li>Contributed to a national policy framework for certifying AI driving capabilities</li></ul></article>
+                <h3>Engineering projects</h3>
+                <article><time>Sep 2022 – Jun 2023</time><strong>Autonomous Driving on Scale Cars — Mobility Capstone Design</strong><p>Sunmoon University (Team Project)</p><ul><li>Developed camera control and image processing modules using OpenCV and NumPy</li><li>Detected lane markings with the Hough transform and identified stop lines and traffic lights using HSV color thresholds</li><li>Processed sensor data for the scale vehicle’s autonomous driving system</li></ul></article>
+                <article><time>Jan 2023 – Mar 2023</time><strong>Object Tracking Systems for Autonomous Vehicles</strong><p>Individual Project</p><ul><li>Implemented object detection and tracking using cascade classifiers</li><li>Analyzed detection failures and explored deep learning alternatives</li></ul></article>
+                <h3>Awards</h3>
+                <article><time>2023</time><strong>Future Mobility Creative Convergence Competition — Best Award</strong><p>DSC (Daejeon, Sejong, Chungnam Regional Innovation Platform)</p></article>
+                <article><time>2022</time><strong>Mobility Innovation Idea Competition — Excellence Award (₩500,000)</strong><p>DSC (Daejeon, Sejong, Chungnam Regional Innovation Platform)</p></article>
+                <article><time>2022</time><strong>Mobility Business Unit Startup Hackathon — Best Award (₩1,000,000)</strong><p>DSC (Daejeon, Sejong, Chungnam Regional Innovation Platform)</p></article>
+                <article><time>2020</time><strong>Korea ICT Convergence EXP - Excellence Award (₩500,000)</strong></article>
+                <article><time>2020</time><strong>Youth Entrepreneurship Challenge – Bronze Prize (₩300,000)</strong></article>
+                <article><time>2020</time><strong>Seoul International Invention Fair – Bronze Prize</strong><p>KIFA (Korea Invention Fair Association)</p></article>
+                <article><time>2020</time><strong>Korea, University DroneClash Campus league – Excellence Award (₩500,000)</strong><p>National Research Foundation of Korea</p></article>
+            </div>
+        </section>
         <section class="contact section" id="contact">
             <h2 class="section-title">Contact</h2>
-
-            <div class="contact__container bd-grid">
-                <form action=""
-                    class="contact__form"
-                    id="contact-form">
-
-                    <input type="text"
-                        name="name"
-                        placeholder="Name"
-                        class="contact__input"
-                        id="contact-name"
-                        autocomplete="name"
-                        required>
-
-                    <input type="email"
-                        name="email"
-                        placeholder="Email"
-                        class="contact__input"
-                        id="contact-email"
-                        autocomplete="email"
-                        required>
-
-                    <textarea
-                        name="message"
-                        id="contact-message"
-                        cols="30"
-                        rows="10"
-                        class="contact__input"
-                        placeholder="Message"
-                        required></textarea>
-
-                    <input type="submit"
-                        value="Send"
-                        class="contact__button button"
-                        id="contact-submit">
-                </form>
+            <div class="profile bd-grid">
+                <p>Seoul, South Korea</p>
+                <p><a href="mailto:jw.si.dgu@gmail.com">jw.si.dgu@gmail.com</a></p>
+                <p><a href="https://www.linkedin.com/in/jiwoo00/">LinkedIn</a> · <a href="https://github.com/Bennnna">GitHub</a></p>
             </div>
         </section>
     </main>
@@ -875,49 +705,15 @@
                 ],
 
                 description: `
-                    <p>
-                        <strong>HybridDriveVLA</strong> is a
-                        Vision-Language-Action framework designed for
-                        autonomous-driving scene understanding and
-                        decision reasoning.
-                    </p>
-
-                    <p>
-                        The framework incorporates Visual Chain-of-Thought
-                        reasoning to progressively analyze visual driving
-                        information. Tree-of-Thought evaluation is used to
-                        compare multiple candidate decisions before
-                        selecting the final action.
-                    </p>
-
-                    <h3>Research Highlights</h3>
-
-                    <ul>
-                        <li>
-                            Vision-based scene interpretation and structured
-                            analysis of driving decisions.
-                        </li>
-
-                        <li>
-                            Visual Chain-of-Thought reasoning for
-                            interpretable autonomous-driving decisions.
-                        </li>
-
-                        <li>
-                            Tree-of-Thought evaluation for comparing
-                            multiple candidate actions.
-                        </li>
-
-                        <li>
-                            Comparative evaluation of candidate actions
-                            and interpretable model-behavior analysis.
-                        </li>
-                    </ul>
+                    <p><strong>HybridDriveVLA: Vision-Language-Action Model with Visual CoT Reasoning and ToT Evaluation for Autonomous Driving</strong></p>
+                    <p>Yipene Cedric Francois Bassole, Sungwoo Kim, Jiwoo Jung, Yunsick Sung. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026.</p>
+                    <p>I designed and implemented a VLA pipeline combining visual chain-of-thought reasoning with tree-of-thought evaluation of candidate trajectories. In the published ST-P3 evaluation, adding visual reasoning reduced the mean collision rate from 0.23% to 0.17%.</p>
+                    <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.pdf" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
                 `
             },
 
             "work-physmargin": {
-                venue: "Physical-Margin Auditing",
+                venue: "LMM Lab · Research tool",
 
                 title: "PhysMargin-CoC",
 
@@ -929,92 +725,7 @@
                 ],
 
                 description: `
-                    <p>
-                        <strong>
-                            Physical-Margin Chain-of-Contradiction
-                            (PhysMargin-CoC)
-                        </strong>
-                        is a deterministic post-hoc auditing framework
-                        for evaluating reasoning–physics consistency in
-                        autonomous-driving Vision-Language-Action models.
-                    </p>
-
-                    <p>
-                        A driving VLA model may generate fluent and
-                        plausible reasoning even when its claims conflict
-                        with the physical state of the driving scene.
-                        PhysMargin-CoC detects these inconsistencies by
-                        comparing action-oriented language with
-                        independently computed physical, comfort, and
-                        behavioral evidence.
-                    </p>
-
-                    <h3>Research Objective</h3>
-
-                    <p>
-                        The objective is not to directly control a vehicle
-                        or predict crashes. The framework audits whether
-                        generated reasoning is consistent with observable
-                        driving conditions and the model's final decision.
-                    </p>
-
-                    <h3>Method</h3>
-
-                    <ul>
-                        <li>
-                            Processes autonomous-driving scenarios from
-                            the Waymo Open Motion Dataset.
-                        </li>
-
-                        <li>
-                            Extracts 12 action-oriented predicates from
-                            generated VLA reasoning.
-                        </li>
-
-                        <li>
-                            Computes six signed physical, comfort, and
-                            behavioral margins independently of the
-                            generated text.
-                        </li>
-
-                        <li>
-                            Applies text-independent margin and
-                            predicate-pair applicability masks.
-                        </li>
-
-                        <li>
-                            Uses a fixed and inspectable 12 × 6
-                            predicate–margin contradiction matrix.
-                        </li>
-
-                        <li>
-                            Produces a deterministic contradiction score
-                            with predicate-level and margin-level evidence
-                            attribution.
-                        </li>
-                    </ul>
-
-                    <h3>Evaluation</h3>
-
-                    <p>
-                        The research performs paired evaluation of a base
-                        multimodal model and a DoRA-adapted model using
-                        identical scene inputs, prompts, data splits, and
-                        decoding conditions. The independent audit path
-                        does not provide physical margins or audit labels
-                        to the model-generation path.
-                    </p>
-
-                    <h3>Key Contribution</h3>
-
-                    <p>
-                        PhysMargin-CoC explicitly separates physical
-                        danger from reasoning contradiction. A hazardous
-                        physical state is not automatically classified as
-                        a contradiction when the model correctly
-                        acknowledges the hazard and selects a compatible
-                        action.
-                    </p>
+                    <p>Developed a post-hoc evaluation tool to flag contradictions between driving explanations and physical evidence using signed margins and applicability masks. I traced individual claims to evidence such as time to collision, headway and braking margins.</p>
                 `
             },
 
@@ -1031,42 +742,10 @@
                 ],
 
                 description: `
-                    <p>
-                        This research proposes a battery state-of-health
-                        estimation method combining a Physics-Informed
-                        Neural Network with momentum contrastive learning.
-                    </p>
-
-                    <p>
-                        Physical knowledge is incorporated into the
-                        neural-network learning process to improve
-                        robustness and generalization under varying
-                        battery operating conditions.
-                    </p>
-
-                    <h3>Research Highlights</h3>
-
-                    <ul>
-                        <li>
-                            Physics-informed learning for battery
-                            degradation modeling.
-                        </li>
-
-                        <li>
-                            Momentum contrastive learning for robust
-                            feature representation.
-                        </li>
-
-                        <li>
-                            Battery state-of-health estimation under
-                            different operational conditions.
-                        </li>
-
-                        <li>
-                            AI-driven physical-system monitoring
-                            methodology.
-                        </li>
-                    </ul>
+                    <p><strong>Physics-Informed Neural Network and Momentum Contrastive Learning for Battery State of Health Estimation</strong></p>
+                    <p>Jiwoo Jung, Yipene Cedric Francois Bassole, Yunsick Sung. Complex &amp; Intelligent Systems, 12, Article 73 (2026).</p>
+                    <p>I designed a shared encoder for a physics-informed neural network and momentum contrastive learning to estimate lithium-ion battery state of health (soh). I led the methodology for this first-author study. The model achieved 0.0952% mean absolute error across four NASA batteries.</p>
+                    <a href="https://link.springer.com/article/10.1007/s40747-025-02194-z" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
                 `
             }
         };
@@ -1214,24 +893,6 @@
         });
 
 
-        /*===== CONTACT FORM =====*/
-        const contactForm =
-            document.getElementById("contact-form");
-
-        if (contactForm) {
-            contactForm.addEventListener(
-                "submit",
-                function (event) {
-                    event.preventDefault();
-
-                    alert(
-                        "Thank you for your message. Please contact me through LinkedIn."
-                    );
-                }
-            );
-        }
-
-
         /*===== SCROLL REVEAL =====*/
         if (typeof ScrollReveal !== "undefined") {
             const scrollReveal = ScrollReveal({
@@ -1243,21 +904,21 @@
             });
 
             scrollReveal.reveal(
-                ".home__data, .about__img, .skills__subtitle",
+                ".home__data, .about__img",
                 {
                     origin: "left"
                 }
             );
 
             scrollReveal.reveal(
-                ".home__img, .about__text, .skills__data",
+                ".home__img, .about__text",
                 {
                     origin: "right"
                 }
             );
 
             scrollReveal.reveal(
-                ".home__social-icon, .work__card, .contact__input",
+                ".home__social-icon, .work__card",
                 {
                     interval: 120
                 }
